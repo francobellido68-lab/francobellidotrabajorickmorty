@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Rick y Morty</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Get+Schwifty&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="light">
+
+    <header>
+        <h1>Rick y Morty — Personajes</h1>
+        <button id="btnTema" onclick="cambiarTema()">🌙 Tema oscuro</button>
+    </header>
+
+    <div id="buscadorWrapper">
+        <input type="text" id="buscador" placeholder="Buscar personaje..." oninput="buscar()">
+    </div>
+
+    <p id="cantidad"></p>
+
+    <div id="contenedor"></div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
